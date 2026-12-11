@@ -66,14 +66,14 @@ GEM
     jwt (3.4.0)
       base64
     logger (1.7.0)
-    loofah (2.25.2)
+    loofah (2.25.3)
       crass (~> 1.0.2)
-      nokogiri (>= 1.12.0)
+      nokogiri (>= 1.19.5)
     method_source (1.1.0)
     minitest (5.26.1)
     mustermann (3.1.1)
     mutex_m (0.3.0)
-    nokogiri (1.15.7-x86_64-linux)
+    nokogiri (1.19.7-x86_64-linux-gnu)
       racc (~> 1.4)
     pp (0.6.4)
       prettyprint

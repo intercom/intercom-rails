@@ -73,7 +73,7 @@ GEM
     minitest (5.26.1)
     mustermann (3.1.1)
     mutex_m (0.3.0)
-    nokogiri (1.15.7-x86_64-linux)
+    nokogiri (1.19.5-x86_64-linux-gnu)
       racc (~> 1.4)
     pp (0.6.4)
       prettyprint
